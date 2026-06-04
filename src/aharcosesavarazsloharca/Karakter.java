@@ -26,12 +26,15 @@ public class Karakter {
         return hely;
     }
 
-    public void setHp(int hp) {
+    private void setHp(int hp) {
         if (hp <= 50 && hp >= 0) {
             this.hp = hp;
         } else {
             this.hp = 0;
         }
+    }
+    public void sebzodes() {
+        this.hp--;
     }
 
     public void setHely(int hely) {
